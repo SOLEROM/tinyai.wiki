@@ -1,16 +1,7 @@
-Welcome to the tinyai wiki!
+# TinyAI Repo Point Of Interest Summary
 
 
-will test here
 
+## MAX
 
-* [link to second page](./secpage.md)
-
-### img test
-
-
-![alt text](image.png)
-
-### aaaa
-
-* [a](./a)
+![](./image/image.png)
