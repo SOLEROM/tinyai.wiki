@@ -11,7 +11,7 @@ The revolution of AI hardware accelerators has significantly transformed the lan
 
 ### vision
 
-<img src="./general/image3.png" alt="alt text" style="width:30%;"/>
+<img src="./general/image3.png" alt="alt text" style="width:10%;"/>
 
 
 ### depth sensing
