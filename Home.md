@@ -18,8 +18,7 @@ The revolution of AI hardware accelerators has significantly transformed the lan
 
 ### depth sensing
 
-<img src="./general/image6.png" alt="alt text" width="400">
-
+<img src="./general/image5.png" alt="alt text" width="200">
 <img src="./general/image4.png" alt="alt text" width="600">
 
 
