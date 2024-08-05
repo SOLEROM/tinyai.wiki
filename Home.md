@@ -4,11 +4,15 @@ The revolution of AI hardware accelerators has significantly transformed the lan
 
 <!-- ![alt text](./general/image.png) -->
 
-<p align="center">
+<p align="left">
   <img src="./general/image.png" alt="alt text" style="width: 60%;">
 </p>
 
-![alt text](./general/image2.png)
+<p align="right">
+  <img src="./general/image2.png" alt="alt text" style="width: 60%;">
+</p>
+
+<!-- ![alt text](./general/image2.png) -->
 
 
 
