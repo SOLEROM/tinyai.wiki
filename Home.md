@@ -2,7 +2,12 @@
 
 The revolution of AI hardware accelerators has significantly transformed the landscape of edge computing, enabling efficient and high-speed AI processing. GPUs and TPUs have been instrumental in providing the computational power required for deep learning tasks, while FPGAs offer flexibility and reconfigurability for diverse AI applications. ARM's Helium technology and AIPEs (AI Processing Engines) bring optimized performance and energy efficiency to embedded and mobile devices. The advent of SNN AIPEs marks a notable advancement, leveraging spiking neural networks to mimic brain-like processing for ultra-low power and real-time AI applications.
 
-![alt text](./general/image.png)
+<!-- ![alt text](./general/image.png) -->
+
+<div style="text-align: center;">
+  <img src="./general/image.png" alt="alt text" style="width: 60%;">
+</div>
+
 ![alt text](./general/image2.png)
 
 
