@@ -1,8 +1,4 @@
-# TinyAI Repo Point Of Interest Summary
-
-* [maker kits](./Maker.md)
-
-## Intro
+# Intro
 
 The revolution of AI hardware accelerators has significantly transformed the landscape of edge computing, enabling efficient and high-speed AI processing. GPUs and TPUs have been instrumental in providing the computational power required for deep learning tasks, while FPGAs offer flexibility and reconfigurability for diverse AI applications. ARM's Helium technology and AIPEs (AI Processing Engines) bring optimized performance and energy efficiency to embedded and mobile devices. The advent of SNN AIPEs marks a notable advancement, leveraging spiking neural networks to mimic brain-like processing for ultra-low power and real-time AI applications.
 
@@ -11,20 +7,21 @@ The revolution of AI hardware accelerators has significantly transformed the lan
 
 ![alt text](./general/image2.png)
 
-## applications
+# applications
 
-vision
+### vision
 
 ![alt text](./general/image3.png)
 
-
-depth sensing
+### depth sensing
 
 ![alt text](./general/image5.png)
 ![alt text](./general/image4.png)
 
 
-speech (always on)
+### speech 
+
+* always on
 
 ![alt text](./general/image6.png)
 ![alt text](./general/image7.png)
@@ -32,22 +29,22 @@ speech (always on)
 ![alt text](./general/image9.png)
 
 
-radar
+### radar
 
 ![](./general/image14.png)
 
 
 
-##
+## analog
 ![alt text](./general/image12.png)
 
 ![alt text](./general/image10.png)
 ![alt text](./general/image11.png)
 
 
-## sensors
+# sensors
 
-#### camera
+### camera
 
 * HM0360 Ultralow Power CIS for Low Energy, Smart Camera
 
@@ -65,11 +62,12 @@ radar
 ![](./sensors/image4.png)   
 
 
-## SW
+# SW
 
 ![](./general/image13.png)
 
 
+# HW
 
 ## xnor
 
@@ -122,7 +120,7 @@ dart
 
 
 
-# Qualcomm
+## Qualcomm
 
 ![](./qualc/image.png)
 
@@ -228,3 +226,8 @@ The WE-I Plus EVB uses a built-in WE-I Plus ASIC (HX6537-A) with embedded Synops
 ![](./jetson/image1.png)
 
 ![](./jetson/image2.png)
+
+
+# kits
+
+* [maker kits](./Maker.md)
