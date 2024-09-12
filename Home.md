@@ -241,7 +241,9 @@ The WE-I Plus EVB uses a built-in WE-I Plus ASIC (HX6537-A) with embedded Synops
 
 <img src="./jetson/image2.png" alt="alt text" width="600">
 
+## intel
 
+* [movidius](https://www.intel.com/content/www/us/en/products/details/processors/movidius-vpu/movidius-myriad-x/products.html)
 
 # kits
 
